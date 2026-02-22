@@ -5,14 +5,13 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import domain.viikkotehtava1.domain.Task
+import domain.viikkotehtava1.data.model.Task
 
 @Composable
-fun DetailScreen(
+fun DetailScreen( //Loppu aika kesken nii en tehny tehtvän muokkaamista :)
     task: Task,
     onDismiss: () -> Unit,
-    onSave: (String, String) -> Unit,
-    onDelete: () -> Unit
+    onSave: (String, String) -> Unit
 ) {
     var title by remember { mutableStateOf(task.title) }
     var description by remember { mutableStateOf(task.description ?: "") }
